@@ -24,7 +24,7 @@ Residents lack one simple place that explains how to save water, how to check fo
 HTML and CSS only.
 
 ## Live website
-(Add the GitHub Pages link)
+(https://saj-csu.github.io/ITE10-FINAL-PROJECT/pages/report.html)
 
 ## Folder structure
 - `index.html`: homepage
@@ -39,4 +39,5 @@ The report form is a demo and does not send data. No JavaScript or backend is us
 
 ## Acknowledgments and references
 - The Odin Project
-- (Add official sources and any images used)
+- LF technologies (faucet_image.jpeg source)
+- ASJHose (hose_leak.jpg)
