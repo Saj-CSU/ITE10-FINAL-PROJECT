@@ -39,5 +39,4 @@ The report form is a demo and does not send data. No JavaScript or backend is us
 
 ## Acknowledgments and references
 - The Odin Project
-- AI assistance (Claude) for starter code, reviewed and edited by the group
 - (Add official sources and any images used)
