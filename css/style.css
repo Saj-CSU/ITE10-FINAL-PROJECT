@@ -1,0 +1,235 @@
+/* Butuan Water Wise - style.css
+   One stylesheet shared by all pages. */
+
+/* 1. Basic settings for the whole page */
+* {
+  box-sizing: border-box;   /* padding and border stay inside the width */
+}
+
+body {
+  margin: 0;                /* remove the default space around the page */
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;         /* space between lines, easier to read */
+  color: #222222;
+  background-color: #ffffff;
+}
+
+img {
+  max-width: 100%;          /* images never go wider than their box */
+  height: auto;
+}
+
+h1, h2, h3 {
+  color: #0b3d63;
+}
+
+a {
+  color: #0b5ea8;
+}
+
+/* 2. Keyboard focus: shows where you are when pressing Tab */
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 4px solid #ffb703;
+  outline-offset: 2px;
+}
+
+/* 3. Skip link: hidden until a keyboard user tabs to it */
+.skip-link {
+  position: absolute;
+  left: -999px;
+}
+
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+  background-color: #ffb703;
+  color: #000000;
+  padding: 8px 12px;
+}
+
+/* 4. Page width: keeps content centered on big screens */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;           /* auto left and right = centered */
+  padding: 0 16px;
+}
+
+/* 5. Header and navigation (uses Flexbox) */
+header {
+  background-color: #0b3d63;
+  color: #ffffff;
+}
+
+.header-inner {
+  display: flex;            /* puts the logo and menu in one row */
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;          /* wraps to a new line if there is no space */
+  gap: 10px;
+  padding: 12px 16px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.logo-link {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav ul {
+  display: flex;            /* menu items in a row */
+  gap: 8px;
+  list-style: none;         /* remove bullet points */
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  display: block;
+  padding: 10px 14px;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+nav a:hover {
+  background-color: #0b5ea8;
+}
+
+/* The page you are on: bold and underlined, not just a color */
+nav a.current {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* 6. Hero section (the big top section of the homepage) */
+.hero {
+  background-color: #e6f2fb;
+  padding: 40px 0;
+}
+
+.button {
+  display: inline-block;
+  background-color: #0b3d63;
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.button:hover {
+  background-color: #0b5ea8;
+}
+
+/* 7. Cards (boxes of information, side by side with Flexbox) */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  flex: 1 1 260px;          /* grow, shrink, start at 260px wide */
+  border: 2px solid #b8cde0;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+/* 8. Notice box (for important messages) */
+.notice {
+  background-color: #fff4d6;
+  border-left: 8px solid #b36b00;
+  padding: 12px 16px;
+}
+
+/* 9. Sections spacing */
+section {
+  padding: 24px 0;
+}
+
+/* 10. Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;   /* single border lines */
+}
+
+th, td {
+  border: 1px solid #b8cde0;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #0b3d63;
+  color: #ffffff;
+}
+
+/* 11. Form */
+form {
+  max-width: 600px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 14px;
+}
+
+input[type="text"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 18px;
+  border: 2px solid #557a95;
+  border-radius: 6px;
+}
+
+button {
+  margin-top: 18px;
+  padding: 12px 24px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #0b3d63;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* 12. Footer */
+footer {
+  background-color: #0b3d63;
+  color: #ffffff;
+  padding: 16px 0;
+  margin-top: 30px;
+}
+
+footer a {
+  color: #ffd166;
+}
+
+/* 13. Responsive design: these rules only apply on small screens */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;   /* menu items stack vertically */
+  }
+
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  th, td {
+    padding: 6px;
+    font-size: 16px;
+  }
+}

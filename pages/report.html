@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Report a water leak and find who to contact in Butuan City.">
+  <title>Report a Leak | Butuan Water Wise</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="header-inner">
+      <a class="logo-link" href="../index.html">Butuan Water Wise</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="tips.html">Save Water</a></li>
+          <li><a class="current" href="report.html">Report a Leak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container">
+      <h1>Report a leak</h1>
+      <p class="notice"><strong>Demo form.</strong> This form shows how a report would look. It does not send anything. For a real leak, contact the offices listed below. In an emergency, call 911.</p>
+    </section>
+
+    <!-- FORM: every input has a label connected by matching for and id -->
+    <section class="container">
+      <h2>Leak report form</h2>
+      <form action="#" method="post">
+
+        <label for="problem">What is the problem?</label>
+        <select id="problem" name="problem" required>
+          <option value="">Choose one</option>
+          <option value="leak">Leaking pipe</option>
+          <option value="burst">Burst pipe</option>
+          <option value="pressure">Low pressure or no water</option>
+          <option value="dirty">Dirty or cloudy water</option>
+        </select>
+
+        <fieldset>
+          <legend>How serious is it?</legend>
+          <label><input type="radio" name="level" value="small" required> Small drip</label>
+          <label><input type="radio" name="level" value="steady"> Steady flow of water</label>
+          <label><input type="radio" name="level" value="severe"> Water gushing or flooding</label>
+        </fieldset>
+
+        <label for="barangay">Barangay</label>
+        <input type="text" id="barangay" name="barangay" required>
+
+        <label for="landmark">Street or nearby landmark</label>
+        <input type="text" id="landmark" name="landmark" required>
+
+        <label for="photo">Photo of the leak (optional)</label>
+        <input type="file" id="photo" name="photo" accept="image/*">
+
+        <label for="details">Details</label>
+        <textarea id="details" name="details" rows="4"></textarea>
+
+        <button type="submit">Submit report</button>
+      </form>
+    </section>
+
+    <section class="container">
+      <h2>Who to contact</h2>
+      <table>
+        <caption>Offices for water concerns</caption>
+        <thead>
+          <tr>
+            <th scope="col">Concern</th>
+            <th scope="col">Who to contact</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Low pressure, interruptions, leaks, billing</th>
+            <td>
+              Butuan City Water District (BCWD) Call Center<br>
+              Mobile: <a href="tel:+639189304234">0918 930 4234</a> or <a href="tel:+639171888726">0917 188 8726</a><br>
+              Landline: <a href="tel:+63858176635">(085) 817-6635</a> or <a href="tel:+63858176736">(085) 817-6736</a>
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Neighborhood concerns</th>
+            <td>Your barangay hall</td>
+          </tr>
+          <tr>
+            <th scope="row">Water safety and health</th>
+            <td>City health office</td>
+          </tr>
+          <tr>
+            <th scope="row">Emergency</th>
+            <td>911</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>The BCWD numbers above were provided by our group. Numbers for the other offices are not listed, so please look them up from the official offices. Confirm all numbers before calling, since they may change.</p>
+
+      <h3>What to prepare before reporting</h3>
+      <ul>
+        <li>Your address and barangay</li>
+        <li>Your account number, if you have one</li>
+        <li>What happened and since when</li>
+        <li>A photo of the leak, if it is safe to take one</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Butuan Water Wise, a hypothetical ITE 10 student project. Not an official government website.</p>
+      <p><a href="credits.html">Credits and references</a></p>
+    </div>
+  </footer>
+</body>
+</html>

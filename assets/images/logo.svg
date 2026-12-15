@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Water drop over waves">
+  <circle cx="32" cy="32" r="30" fill="#0b5ea8"/>
+  <path d="M32 10 C32 10 18 26 18 35 a14 14 0 0 0 28 0 C46 26 32 10 32 10 Z" fill="#ffd166"/>
+  <path d="M8 48 q6 -5 12 0 t12 0 t12 0 t12 0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+</svg>
