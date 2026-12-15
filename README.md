@@ -24,7 +24,7 @@ Residents lack one simple place that explains how to save water, how to check fo
 HTML and CSS only.
 
 ## Live website
-(https://saj-csu.github.io/ITE10-FINAL-PROJECT/pages/report.html)
+(https://saj-csu.github.io/ITE10-FINAL-PROJECT/index.html)
 
 ## Folder structure
 - `index.html`: homepage
