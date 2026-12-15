@@ -219,6 +219,10 @@ footer a {
   color: #ffd166;
 }
 
+footer p {
+  margin: 4px 0;
+}
+
 /* 13. Responsive design: these rules only apply on small screens */
 @media (max-width: 600px) {
   nav ul {
