@@ -77,6 +77,9 @@ header {
 }
 
 .logo-link {
+  display: flex;            /* puts the logo and text in one row */
+  align-items: center;      /* centers both vertically */
+  gap: 10px;                /* space between logo and text */
   color: #ffffff;
   font-size: 22px;
   font-weight: bold;
